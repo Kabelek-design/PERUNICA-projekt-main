@@ -81,3 +81,76 @@ main .intro-seo {
 main .intro-seo h2 {
   color: #d9a441;
 }
+
+// Podmenu "Oferta"
+.nav-submenu {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media screen and (min-width: 768px) {
+  #navbar .nav-offer,
+  #navbar-info .nav-offer {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  #navbar .nav-submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 260px;
+    padding: 8px 0;
+    background: #0f0c07;
+    border: 1px solid #d9a441;
+    z-index: 1200;
+  }
+
+  #navbar .nav-offer:hover .nav-submenu,
+  #navbar .nav-offer:focus-within .nav-submenu {
+    display: block;
+  }
+
+  #navbar .nav-submenu a {
+    display: block;
+    padding: 8px 18px;
+    font-size: 18px;
+    line-height: 1.4;
+    letter-spacing: normal;
+    text-align: left;
+    white-space: nowrap;
+    color: #fff;
+  }
+
+  #navbar .nav-submenu a:hover {
+    color: #d9a441;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  #navbar input[type="checkbox"]:checked ~ .nav-offer a {
+    transform: translateX(0);
+  }
+
+  #navbar .nav-submenu a {
+    height: 5vh;
+    font-size: 1.1rem;
+    opacity: 0.85;
+  }
+}
+
+// Mniejszy odstęp między tekstem a nagłówkiem "Oferta".
+// Nagłówek jest przesunięty o top (50px / 120px), więc odstęp = margines + top = 40px.
+.intro-seo.intro-seo--before-offer {
+  margin-bottom: -10px;
+}
+
+@media screen and (min-width: 992px) {
+  .intro-seo.intro-seo--before-offer {
+    margin-bottom: -80px;
+  }
+}

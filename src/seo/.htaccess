@@ -1,5 +1,11 @@
 RewriteEngine On
 
+# Stare adresy podstron -> nowe adresy (301)
+RewriteRule ^informacja-turystyczna\.html$ https://perunica.pl/atrakcje-turystyczne.html [R=301,L,NE,NC]
+RewriteRule ^szlak-kulinarny\.html$ https://perunica.pl/pamiatki-upominki-gadzety.html [R=301,L,NE,NC]
+RewriteRule ^kolo-roku\.html$ https://perunica.pl/pracownia-magii-i-tradycji.html [R=301,L,NE,NC]
+RewriteRule ^team-building\.html$ https://perunica.pl/warsztaty-tematyczne.html [R=301,L,NE,NC]
+
 # Redirect explicit home-page aliases without redirecting DirectoryIndex requests.
 RewriteCond %{HTTP_HOST} ^(?:www\.)?perunica\.pl(?::\d+)?$ [NC]
 RewriteCond %{THE_REQUEST} "\s/+index\.(?:html|php)(?:[?\s])" [NC]

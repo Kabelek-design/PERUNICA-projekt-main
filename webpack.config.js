@@ -7,13 +7,13 @@ const TerserPlugin = require('terser-webpack-plugin');
 
 const pages = [
   'index',
-  'informacja-turystyczna',
-  'kolo-roku',
+  'atrakcje-turystyczne',
+  'pracownia-magii-i-tradycji',
   'kontakt',
   'odkryjperunice',
-  'szlak-kulinarny',
+  'pamiatki-upominki-gadzety',
   'szlak-czarownic',
-  'team-building',
+  'warsztaty-tematyczne',
   'pdfs',
   'demo-index'
 ];
