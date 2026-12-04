@@ -54,3 +54,30 @@
     background-image: url('../images/design/perun-477.webp');
   }
 }
+
+.intro-seo {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 0 16px;
+  text-align: left;
+  line-height: 1.6;
+}
+
+.intro-seo h2 {
+  margin: 1.8em 0 0.5em;
+  font-size: 1.6rem;
+}
+
+.split-heading > .h1-sub {
+  font-size: clamp(26px, 5vw, 80px) !important;
+  line-height: 1.15 !important;
+  letter-spacing: normal !important;
+}
+
+main .intro-seo {
+  color: #e9dfd0;
+}
+
+main .intro-seo h2 {
+  color: #d9a441;
+}
